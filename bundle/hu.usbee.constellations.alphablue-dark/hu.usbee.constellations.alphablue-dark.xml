@@ -3,7 +3,7 @@
   <source type="git"
           url="https://github.com/usbeehu/alphablue-constellations"
           commit="d4f6ed93fd061189a6a3de9a2f41ddc53654addc"
-          path="alphablue-constellations/alphablue-dark" />
+          path="alphablue-dark" />
   <developer id="hu.usbee">
     <name>Balázs Szulovszky</name>
   </developer>
