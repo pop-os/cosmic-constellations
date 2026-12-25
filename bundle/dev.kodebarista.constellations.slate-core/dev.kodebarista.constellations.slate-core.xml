@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bundle id="dev.kodebarista.constellations.slate-core">
+  <source type="git"
+          url="https://github.com/KodeBarista/constellations"
+          commit="ed30194e3aef8eceb492e982d66bed8d75c3407d8c927505011dd212e3eefd67"
+          path="slate-core" />
+  <developer id="dev.kodebarista">
+    <name>Kartik Nayak</name>
+  </developer>
+  <project_license>GPL-3.0-only</project_license>
+</bundle>
