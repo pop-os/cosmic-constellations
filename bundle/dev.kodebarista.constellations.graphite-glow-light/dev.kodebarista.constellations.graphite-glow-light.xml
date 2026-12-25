@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bundle id="dev.kodebarista.constellations.graphite-glow-light">
+  <source type="git"
+          url="https://github.com/KodeBarista/constellations"
+          commit="67fa39d41451543c388b4ae82824883f587021aa3620f9847e359ac837f50f0b"
+          path="graphite-glow-light" />
+  <developer id="dev.kodebarista">
+    <name>Kartik Nayak</name>
+  </developer>
+  <project_license>GPL-3.0-only</project_license>
+</bundle>
