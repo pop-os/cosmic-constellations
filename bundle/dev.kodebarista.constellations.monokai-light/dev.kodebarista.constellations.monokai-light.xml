@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bundle id="dev.kodebarista.constellations.monokai-light">
+  <source type="git"
+          url="https://github.com/KodeBarista/constellations"
+          commit="d8b88f981e9546af506c3fa09a100ef18938f69ec6ed31ae9ba567dbbae9f1a7"
+          path="monokai-light" />
+  <developer id="dev.kodebarista">
+    <name>Kartik Nayak</name>
+  </developer>
+  <project_license>GPL-3.0-only</project_license>
+</bundle>
