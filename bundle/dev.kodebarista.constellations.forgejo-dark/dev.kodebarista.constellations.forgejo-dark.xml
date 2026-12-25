@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bundle id="dev.kodebarista.constellations.forgejo-dark">
+  <source type="git"
+          url="https://github.com/KodeBarista/constellations"
+          commit="efd7a8beab9a0963d00e2be47a0fc0f76a531aae58922d15e32a7ad5342d0422"
+          path="forgejo-dark" />
+  <developer id="dev.kodebarista">
+    <name>Kartik Nayak</name>
+  </developer>
+  <project_license>GPL-3.0-only</project_license>
+</bundle>
