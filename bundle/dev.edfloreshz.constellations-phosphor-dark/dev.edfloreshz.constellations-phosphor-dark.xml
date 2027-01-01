@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bundle id="dev.edfloreshz.constellations-phosphor-dark">
+  <source type="git"
+          url="https://github.com/edfloreshz/constellations"
+          commit="9afc1bc29f10ddb1eccb8d9a00ff554656748f53"
+          path="phosphor-dark" />
+  <developer id="dev.edfloreshz">
+    <name>Eduardo Flores</name>
+  </developer>
+  <project_license>GPL-3.0-only</project_license>
+</bundle>
